@@ -4,6 +4,7 @@ public class Estudiante {
 
     String nombre;
     String apellido;
+    String carrera;
     int cedula;
 
     Estudiante() {
@@ -28,6 +29,7 @@ public class Estudiante {
     public void imprimir() {
         System.out.println("El nombre: " + nombre
                 + " ,su apellido: " + apellido
-                + " ,su cedula: " + cedula);
+                + " ,su cedula: " + cedula
+                + " ,su carrera: " + carrera);
     }
 }

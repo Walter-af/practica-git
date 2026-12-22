@@ -8,7 +8,6 @@ public class Main {
         a1.nombre = "Mario";
         a1.apellido = "Palma";
         a1.cedula = 12345;
-        a1.cedula = 12345;
         a1.carrera = "Ingenieria en Software";
         a1.imprimir();
 
@@ -16,7 +15,6 @@ public class Main {
         a2.nombre = "Juan";
         a2.apellido = "Torres";
         a2.cedula = 89876;
-        a2.cedula = 12345;
         a2.carrera = "TIC";
         a2.imprimir();
 
@@ -31,7 +29,7 @@ public class Main {
         a4.nombre = "Walter";
         a4.apellido = "Ganchozo";
         a4.cedula = 8505249;
-        a4.carrera = "Telematica";
+        a4.carrera = "TIC";
         a4.imprimir();
     }
 }
